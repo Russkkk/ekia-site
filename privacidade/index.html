@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Política de Privacidade do Ekia, aplicativo de aprendizado de inglês gamificado em fase de testes (beta fechado)."
+    />
+    <link rel="icon" href="data:," />
+    <title>Ekia — Política de Privacidade</title>
+    <style>
+      :root {
+        --noite: #0d0a2e;
+        --noite-2: #171040;
+        --violeta: #7b2ff7;
+        --magenta: #e93d9a;
+        --ciano: #00d4ff;
+        --ambar: #ff9e3d;
+        --texto: #f2f0ff;
+        --texto-suave: #c6c1ea;
+        --linha: rgba(198, 193, 234, 0.22);
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background:
+          radial-gradient(560px 340px at 88% -60px, rgba(123, 47, 247, 0.38), transparent 65%),
+          radial-gradient(480px 300px at -10% 240px, rgba(0, 212, 255, 0.14), transparent 65%),
+          radial-gradient(520px 320px at 105% 62%, rgba(233, 61, 154, 0.13), transparent 65%),
+          var(--noite);
+        color: var(--texto);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+        font-size: 1.0625rem;
+        line-height: 1.65;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      main {
+        max-width: 44rem;
+        margin: 0 auto;
+        padding: 2.25rem 1.25rem 3.5rem;
+      }
+      .marca {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        margin-bottom: 2rem;
+      }
+      .marca svg { flex: none; }
+      .marca .nome {
+        font-size: 1.65rem;
+        font-weight: 800;
+        letter-spacing: 0.01em;
+        line-height: 1;
+        background: linear-gradient(92deg, var(--ciano), var(--violeta) 42%, var(--magenta) 72%, var(--ambar));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .marca .lema {
+        display: block;
+        margin-top: 0.3rem;
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.32em;
+        text-transform: uppercase;
+        color: var(--texto-suave);
+      }
+      h1 {
+        font-size: clamp(1.7rem, 6vw, 2.3rem);
+        line-height: 1.18;
+        margin: 0 0 0.6rem;
+        letter-spacing: -0.01em;
+      }
+      .atualizacao {
+        margin: 0 0 1.75rem;
+        color: var(--texto-suave);
+        font-size: 0.95rem;
+      }
+      .atualizacao::after {
+        content: "";
+        display: block;
+        height: 3px;
+        margin-top: 1.5rem;
+        border-radius: 999px;
+        background: linear-gradient(90deg, var(--ciano), var(--violeta), var(--magenta), var(--ambar));
+      }
+      p { margin: 0 0 1.05rem; }
+      strong { color: #ffffff; }
+      section { margin-top: 2.1rem; }
+      h2 {
+        font-size: 1.22rem;
+        line-height: 1.3;
+        margin: 0 0 0.7rem;
+        padding-bottom: 0.45rem;
+        border-bottom: 1px solid var(--linha);
+      }
+      ul {
+        margin: 0 0 1.05rem;
+        padding-left: 1.35rem;
+      }
+      li { margin-bottom: 0.35rem; }
+      li::marker { color: var(--magenta); }
+      .contato {
+        margin-top: 1.1rem;
+        padding: 1.1rem 1.2rem;
+        border: 1px solid var(--linha);
+        border-radius: 14px;
+        background: linear-gradient(160deg, rgba(123, 47, 247, 0.16), rgba(23, 16, 64, 0.55));
+      }
+      .contato p { margin: 0; }
+      .contato p + p { margin-top: 0.25rem; }
+      a {
+        color: var(--ciano);
+        text-decoration-color: rgba(0, 212, 255, 0.45);
+        text-underline-offset: 3px;
+        overflow-wrap: anywhere;
+      }
+      .contato a {
+        display: inline-block;
+        padding: 0.45rem 0;
+        min-height: 2.25rem;
+      }
+      footer {
+        margin-top: 3rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--linha);
+        color: var(--texto-suave);
+        font-size: 0.92rem;
+      }
+      footer p { margin: 0; }
+      @media (min-width: 40rem) {
+        main { padding: 3.25rem 2rem 4.5rem; }
+      }
+      @media print {
+        body { background: #ffffff; color: #171040; }
+        .marca .nome { color: #171040; background: none; }
+        .marca .lema, .atualizacao, footer { color: #44406e; }
+        strong { color: #171040; }
+        h2, footer { border-color: #d8d4f2; }
+        .contato { background: none; border-color: #d8d4f2; }
+        a { color: #171040; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="marca" aria-hidden="true">
+        <svg width="44" height="44" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="eco" x1="4" y1="6" x2="44" y2="42" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FF9E3D" />
+              <stop offset="0.45" stop-color="#E93D9A" />
+              <stop offset="0.75" stop-color="#7B2FF7" />
+              <stop offset="1" stop-color="#00D4FF" />
+            </linearGradient>
+          </defs>
+          <path d="M6 10c7-3.4 15-4.4 22-2.6-1.6 4.6-6.4 7.4-13 7.8L6 16V10Z" fill="url(#eco)" />
+          <path d="M6 21.4c7.4-2.6 15.6-2.8 23-.4-2.4 4.4-7.6 6.6-14.2 6.4L6 27.2v-5.8Z" fill="url(#eco)" />
+          <path d="M6 32.6c6.8-1.8 14.4-1.4 21 1.2C24.6 38.4 19.4 41 12.6 41.6L6 42v-9.4Z" fill="url(#eco)" />
+          <path d="M34.5 17.5a9.5 9.5 0 0 1 0 13" stroke="#E93D9A" stroke-width="3" stroke-linecap="round" />
+          <path d="M39.5 13.5a15.5 15.5 0 0 1 0 21" stroke="#00D4FF" stroke-width="3" stroke-linecap="round" />
+        </svg>
+        <span>
+          <span class="nome">Ekia</span>
+          <span class="lema">Voz que volta</span>
+        </span>
+      </div>
+
+      <h1>Ekia — Política de Privacidade</h1>
+      <p class="atualizacao">Última atualização: 26 de dezembro de 2026</p>
+
+      <p>O Ekia é um aplicativo de aprendizado de inglês gamificado, atualmente em fase de testes (beta fechado). Esta política explica, em linguagem simples, quais dados o aplicativo usa e para quê.</p>
+
+      <section>
+        <h2>1. Resumo honesto</h2>
+        <p>Nesta fase, o Ekia funciona <strong>no seu aparelho, sem servidor nosso</strong>. Não há conta de usuário, não pedimos nome, e-mail ou senha, não exibimos anúncios, não vendemos nada dentro do app e não coletamos os seus dados pessoais.</p>
+      </section>
+
+      <section>
+        <h2>2. Dados guardados no seu aparelho</h2>
+        <p>O Ekia guarda <strong>localmente, no seu celular</strong>, o seu progresso de aprendizado: lições concluídas, XP, nível, configurações e o histórico resumido das suas sessões de conversação (resumos em texto, sem gravações de voz). Esses dados ficam no armazenamento do próprio aplicativo e servem apenas para o app funcionar e mostrar a sua evolução.</p>
+        <p>O seu progresso <strong>não é enviado para um servidor nosso</strong>. Se você desinstalar o aplicativo ou limpar os dados dele nas configurações do Android, esse progresso local é apagado.</p>
+      </section>
+
+      <section>
+        <h2>3. Microfone e fala</h2>
+        <p>Algumas atividades de fala (speaking) usam o <strong>microfone</strong> do aparelho, sempre com a sua permissão, que você pode negar ou revogar a qualquer momento nas configurações do Android. Sem a permissão, o restante do aplicativo continua funcionando, e as atividades de fala podem ser puladas.</p>
+        <p>A conversação do Ekia nesta fase é <strong>roteirizada e roda dentro do app</strong>: as respostas dos personagens já vêm escritas no aplicativo, sem inteligência artificial na nuvem e sem envio da sua conversa para um servidor nosso.</p>
+        <p>Para transformar a sua fala em texto, o Ekia usa o <strong>serviço de reconhecimento de voz do seu próprio aparelho</strong>. Dependendo do aparelho e das suas configurações, esse serviço pode processar a fala fora do celular, seguindo as regras do fabricante do aparelho ou do serviço de voz dele. O Ekia em si não recebe nem guarda essa gravação.</p>
+        <p>O Ekia <strong>não guarda gravações da sua voz</strong>.</p>
+      </section>
+
+      <section>
+        <h2>4. O que não coletamos nesta fase</h2>
+        <p>Nesta fase de beta, o Ekia <strong>não</strong> coleta: nome, e-mail, telefone, localização, contatos, fotos, dados de pagamento nem identificadores de publicidade. Não vendemos dados pessoais e não exibimos anúncios.</p>
+        <p>Também não usamos ferramentas de medição de uso (analytics) nem de relatório de erros nesta fase. Se algo assim for ligado no futuro, esta política será atualizada <strong>antes</strong>, dizendo exatamente o que é medido.</p>
+      </section>
+
+      <section>
+        <h2>5. Serviços de terceiros</h2>
+        <p>Nesta fase, o Ekia não usa servidor próprio nem provedor de inteligência artificial para a conversação. Os únicos serviços envolvidos são os do próprio aparelho: o reconhecimento de voz e a leitura em voz alta (texto para fala) do Android, quando você usa atividades de fala e escuta. O aplicativo pede apenas duas permissões: microfone, para as atividades de fala, e acesso à internet, que o serviço de voz do aparelho pode usar.</p>
+      </section>
+
+      <section>
+        <h2>6. Crianças e adolescentes</h2>
+        <p>O beta do Ekia é aberto a todas as idades, e <strong>menores de idade devem usar o aplicativo com autorização e supervisão dos pais ou responsáveis</strong>. Não coletamos dados pessoais de crianças — na verdade, nesta fase, não coletamos dados pessoais de ninguém, como explicado acima.</p>
+      </section>
+
+      <section>
+        <h2>7. Seus direitos</h2>
+        <p>Como os seus dados de progresso ficam só no seu aparelho, você controla tudo diretamente:</p>
+        <ul>
+          <li>revogar a permissão do microfone a qualquer momento;</li>
+          <li>apagar os dados do aplicativo nas configurações do Android;</li>
+          <li>sair do beta desinstalando o app, o que apaga o progresso local.</li>
+        </ul>
+        <p>Para dúvidas ou pedidos sobre os seus dados, fale com a gente:</p>
+        <div class="contato">
+          <p>Responsável pelo Ekia: ARK Studio</p>
+          <p>E-mail de contato: <a href="mailto:renatoalexandreribeiro@gmail.com">renatoalexandreribeiro@gmail.com</a></p>
+        </div>
+      </section>
+
+      <section>
+        <h2>8. Mudanças nesta política</h2>
+        <p>Como o Ekia está em testes, esta política pode mudar — por exemplo, se no futuro entrarem conta de usuário, medição de uso, anúncios, compras ou conversa livre com inteligência artificial. Mudanças relevantes serão avisadas dentro do aplicativo ou pelo canal do beta <strong>antes</strong> de valerem, e a data no topo desta página será atualizada.</p>
+      </section>
+
+      <footer>
+        <p>Ekia — Inglês gamificado · ARK Studio</p>
+      </footer>
+    </main>
+  </body>
+</html>
